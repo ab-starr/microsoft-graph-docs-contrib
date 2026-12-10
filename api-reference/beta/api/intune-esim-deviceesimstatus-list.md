@@ -27,7 +27,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 The `DeviceManagementManagedDevices.ReadWrite.All` permission grants the same read-only access as `DeviceManagementManagedDevices.Read.All` for this API. It doesn't enable write operations.
 
-Access also requires the Intune role-based access control (RBAC) permission `Microsoft.Intune/ManagedDevices/Read`.
+All calls to this API, including requests for subsequent pages, require the Intune role-based access control (RBAC) permission `managedDevices/Read` (`Microsoft.Intune/ManagedDevices/Read`). This requirement is in addition to the Microsoft Graph permission scopes.
 
 ## HTTP request
 

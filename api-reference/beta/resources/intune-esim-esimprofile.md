@@ -21,6 +21,8 @@ Represents an embedded SIM (eSIM) profile reported for a Microsoft Intune manage
 
 This complex type is returned in the **eSimProfiles** property of [deviceESimStatus](../resources/intune-esim-deviceesimstatus.md). It isn't independently addressable.
 
+All calls that return these profiles require the Intune role-based access control (RBAC) permission `managedDevices/Read` (`Microsoft.Intune/ManagedDevices/Read`), in addition to the Microsoft Graph permission scopes described in the [list operation](../api/intune-esim-deviceesimstatus-list.md#permissions).
+
 ## Properties
 
 All properties are optional and read-only. Availability depends on the device platform. String and Int32 properties return `null` when not reported. Boolean properties are non-nullable and default to `false`.

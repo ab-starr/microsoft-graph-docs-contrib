@@ -21,6 +21,8 @@ Represents the reported embedded SIM (eSIM) profiles and status for a Microsoft 
 
 Use the list operation to retrieve eSIM status across devices in a tenant. Each object represents one device and can contain multiple profiles. This API is read-only and supports only listing the collection. Getting an individual object by ID, creating, updating, and deleting objects aren't supported.
 
+All calls to retrieve this resource require the Intune role-based access control (RBAC) permission `managedDevices/Read` (`Microsoft.Intune/ManagedDevices/Read`), in addition to the Microsoft Graph permission scopes described in the [list operation](../api/intune-esim-deviceesimstatus-list.md#permissions).
+
 ## Methods
 
 |Method|Return type|Description|
