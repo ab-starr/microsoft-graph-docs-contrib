@@ -3,6 +3,64 @@
     {
       "ChangeList": [
         {
+          "Id": "584b130e-fa04-43c1-8d7f-c209804d9031",
+          "ApiChange": "Resource",
+          "ChangedApiName": "deviceESimStatus",
+          "ChangeType": "Addition",
+          "Description": "DRAFT - not a release announcement; availability and release timing are unconfirmed. Added draft documentation for the [deviceESimStatus](https://learn.microsoft.com/en-us/graph/api/resources/intune-esim-deviceesimstatus?view=graph-rest-beta&preserve-view=true) resource type to report eSIM profiles and status across managed devices in a tenant.",
+          "Target": "deviceESimStatus"
+        },
+        {
+          "Id": "584b130e-fa04-43c1-8d7f-c209804d9031",
+          "ApiChange": "Method",
+          "ChangedApiName": "list",
+          "ChangeType": "Addition",
+          "Description": "DRAFT - not a release announcement; availability and release timing are unconfirmed. Added draft documentation for the [list](https://learn.microsoft.com/en-us/graph/api/intune-esim-deviceesimstatus-list?view=graph-rest-beta&preserve-view=true) operation to read tenant-level eSIM status with server-driven pagination.",
+          "Target": "deviceESimStatus"
+        },
+        {
+          "Id": "584b130e-fa04-43c1-8d7f-c209804d9031",
+          "ApiChange": "Resource",
+          "ChangedApiName": "eSimProfile",
+          "ChangeType": "Addition",
+          "Description": "DRAFT - not a release announcement; availability and release timing are unconfirmed. Added draft documentation for the [eSimProfile](https://learn.microsoft.com/en-us/graph/api/resources/intune-esim-esimprofile?view=graph-rest-beta&preserve-view=true) complex type returned in the **eSimProfiles** property of deviceESimStatus.",
+          "Target": "eSimProfile"
+        },
+        {
+          "Id": "584b130e-fa04-43c1-8d7f-c209804d9031",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "eSimDiscoveryState",
+          "ChangeType": "Addition",
+          "Description": "DRAFT - not a release announcement; availability and release timing are unconfirmed. Added draft documentation for the **eSimDiscoveryState** enumeration in the **discoveryState** property description of [eSimProfile](https://learn.microsoft.com/en-us/graph/api/resources/intune-esim-esimprofile?view=graph-rest-beta&preserve-view=true).",
+          "Target": "eSimDiscoveryState"
+        },
+        {
+          "Id": "584b130e-fa04-43c1-8d7f-c209804d9031",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "eSimProfileErrorDetail",
+          "ChangeType": "Addition",
+          "Description": "DRAFT - not a release announcement; availability and release timing are unconfirmed. Added draft documentation for the **eSimProfileErrorDetail** enumeration in the **errorDetail** and **downloadErrorDetail** property descriptions of [eSimProfile](https://learn.microsoft.com/en-us/graph/api/resources/intune-esim-esimprofile?view=graph-rest-beta&preserve-view=true).",
+          "Target": "eSimProfileErrorDetail"
+        },
+        {
+          "Id": "584b130e-fa04-43c1-8d7f-c209804d9031",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "eSimProfileState",
+          "ChangeType": "Addition",
+          "Description": "DRAFT - not a release announcement; availability and release timing are unconfirmed. Added draft documentation for the **eSimProfileState** enumeration in the **state** property description of [eSimProfile](https://learn.microsoft.com/en-us/graph/api/resources/intune-esim-esimprofile?view=graph-rest-beta&preserve-view=true).",
+          "Target": "eSimProfileState"
+        }
+      ],
+      "Id": "584b130e-fa04-43c1-8d7f-c209804d9031",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-09T22:58:08.5495808Z",
+      "WorkloadArea": "Device and app management",
+      "SubArea": "Intune"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "1ef2d0c3-3ec9-407b-acd4-1ee9791691ce",
           "ApiChange": "Resource",
           "ChangedApiName": "samsungEFotaFirmwareVersion",

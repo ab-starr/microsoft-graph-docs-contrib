@@ -13,6 +13,68 @@ ms.custom: sfi-ropc-nochange
 
 Namespace: microsoft.graph
 
+### eSimDiscoveryState values
+
+|Member|
+|:---|
+|unknown|
+|requested|
+|executing|
+|completed|
+|failed|
+|unknownFutureValue|
+
+### eSimProfileErrorDetail values
+
+|Member|
+|:---|
+|none|
+|cardGeneralFailure|
+|confirmationCodeIncorrect|
+|confirmationCodeMissing|
+|confirmationCodeMaxRetriesExceeded|
+|forbiddenByPolicy|
+|invalidMatchingId|
+|noEligibleProfileForThisDevice|
+|notEnoughSpaceOnCard|
+|operationAborted|
+|profileEidMismatch|
+|profileNotAvailableForNewBinding|
+|profileNotReleasedByOperator|
+|remoteServerGeneralFailure|
+|remoteServerUnreachable|
+|timeoutWaitingForUserConsent|
+|operationProhibitedByProfileClass|
+|provisioningProfileNotPresent|
+|noCorrespondingRequest|
+|timeoutWaitingForResponse|
+|iccidAlreadyExists|
+|profileProcessingError|
+|remoteServerNotTrusted|
+|profileDownloadMaxRetriesExceeded|
+|winhttpNameNotResolved|
+|winhttpOperationCancelled|
+|statusUnspecified|
+|inProgress|
+|pendingUserAction|
+|errorSetupInProgress|
+|errorUserDenied|
+|internalError|
+|errorIccIdNotFound|
+|errorMultipleActiveEsimsNoAvailableSlot|
+|unknownFutureValue|
+
+### eSimProfileState values
+
+|Member|
+|:---|
+|unknown|
+|installing|
+|installed|
+|deleting|
+|error|
+|unknownFutureValue|
+
 ### resourceQuotaType values
 
 |Member|
